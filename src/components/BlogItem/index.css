@@ -1,0 +1,21 @@
+/* Write your CSS code here */
+.list-item {
+  padding: 5px;
+  list-style: none;
+}
+.h-line {
+  border: 1px solid gray;
+}
+.top-div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.title {
+  font-weight: bold;
+  font-size: 30px;
+}
+.date,
+.description {
+  color: gray;
+}

@@ -1,0 +1,14 @@
+.home-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+.top-container {
+  text-align: center;
+}
+.profile-img {
+  height: 150px;
+  width: 150px;
+}
